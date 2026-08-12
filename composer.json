@@ -1,0 +1,31 @@
+{
+    "name": "ramondev/html-table-builder",
+    "description": "Builds and renders an HTML table from an array or Eloquent collection",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0|^13.0",
+        "illuminate/database": "^9.0|^10.0|^11.0|^12.0|^13.0",
+        "illuminate/view": "^9.0|^10.0|^11.0|^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ramondev\\HtmlTableBuilder\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ramondev\\HtmlTableBuilder\\HTMLTableBuilderProvider"
+            ]
+        }
+    },
+    "authors": [
+        {
+            "name": "Adeyemi Abdulramon"
+        }
+    ],
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
